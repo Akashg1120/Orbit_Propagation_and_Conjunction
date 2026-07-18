@@ -1,0 +1,57 @@
+{
+  "analysis_start_utc": "2026-07-19T00:00:00.000000Z",
+  "analysis_end_utc": "2026-07-26T00:00:00.000000Z",
+  "model_scope": {
+    "propagation": "two-body gravity with optional J2",
+    "covariance": "fixed 3x3 inertial position covariance; not propagated",
+    "maneuver": "continuous three-component RTN impulse"
+  },
+  "baseline": {
+    "tca_utc": "2026-07-20T00:17:07.748236Z",
+    "miss_distance_km": 0.015712110784596757,
+    "relative_speed_km_s": 9.375097885429549,
+    "relative_position_km": [
+      -2.2422636902774684e-06,
+      4.969193469150923e-06,
+      0.015712109838809413
+    ],
+    "relative_velocity_km_s": [
+      3.2064519904497466,
+      -8.80971766182674,
+      0.0008445261636369494
+    ],
+    "collision_probability": 0.028810268356115547
+  },
+  "candidate_count": 5,
+  "recommended_candidate": {
+    "burn_epoch_utc": "2026-07-19T12:17:07.748236Z",
+    "lead_time_hours": 12.0,
+    "delta_v_rtn_m_s": [
+      -0.0023429415207141843,
+      -0.12281128733378473,
+      0.000996663973384558
+    ],
+    "delta_v_magnitude_m_s": 0.1228376774879221,
+    "tca_epoch_utc": "2026-07-19T22:39:57.084985Z",
+    "miss_distance_km": 4.194393353102953,
+    "improvement_km": 4.178681242318357,
+    "relative_speed_km_s": 9.375306851896278,
+    "collision_probability": 0.0,
+    "objective_value": 0.1456132369157162,
+    "propellant_kg": 0.02846727396971227,
+    "meets_target": false,
+    "optimizer_success": true,
+    "optimizer_message": "Optimization terminated successfully.",
+    "optimizer_function_evaluations": 732,
+    "surrogate_miss_distance_km": 15.550349011180009,
+    "surrogate_collision_probability": 0.0
+  },
+  "software": {
+    "propagation": "poliastro CowellPropagator",
+    "tca_optimization": "scipy.optimize.minimize_scalar",
+    "maneuver_optimization": "scipy.optimize.differential_evolution",
+    "collision_probability": "scipy.integrate.quad",
+    "interpolation": "scipy.interpolate.CubicHermiteSpline",
+    "units_and_time": "astropy.units and astropy.time"
+  }
+}

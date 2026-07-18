@@ -1,0 +1,5 @@
+poliastro==0.17.0
+astropy>=5.0,<6
+numpy>=1.23,<1.25
+scipy>=1.9,<1.11
+matplotlib>=3.6,<3.8
